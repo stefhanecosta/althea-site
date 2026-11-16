@@ -1,0 +1,66 @@
+/* ---------- Modal ---------- */
+.modal {
+  position: fixed; inset: 0; z-index: 70;
+  display: grid; place-items: center;
+  padding: var(--s3);
+}
+.modal-backdrop { position: absolute; inset: 0; background: rgba(30, 27, 24, .45); animation: fade .3s var(--ease); }
+@keyframes fade { from { opacity: 0; } }
+.modal-panel {
+  position: relative;
+  width: min(920px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow: hidden;
+  background: var(--offwhite);
+  border-radius: var(--raio-lg);
+  box-shadow: var(--sombra-forte);
+  animation: pop .35s var(--ease);
+}
+@keyframes pop { from { opacity: 0; transform: translateY(16px) scale(.98); } }
+.modal-close { position: absolute; top: var(--s2); right: var(--s2); z-index: 2; background: var(--offwhite); }
+
+.detail { 
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: calc(100vh - 48px);
+  max-height: 700px;
+}
+
+.detail-media {
+  background: var(--branco);
+  display: grid;
+  place-items: center;
+  padding: var(--s4);
+  border-radius: var(--raio-lg) 0 0 var(--raio-lg);
+  min-height: 0;
+  overflow: hidden;
+}
+
+.detail-media img {
+  width: 100%;
+  height: 100%;
+  max-height: 460px;
+  object-fit: contain;
+}
+
+.detail-info {
+  padding: var(--s6) var(--s5) var(--s5);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.detail-cat { font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--texto-suave); margin-bottom: var(--s1); }
+.detail-name { font-family: var(--fonte-titulo); font-weight: 600; font-size: clamp(28px, 3vw, 36px); line-height: 1.15; margin-bottom: var(--s2); }
+.detail-price { font-size: 24px; font-weight: 600; margin-bottom: var(--s3); }
+.detail-price small { display: block; font-size: 13px; font-weight: 400; color: var(--texto-suave); }
+.detail-desc { color: var(--texto-suave); font-size: 15px; line-height: 1.7; text-align: justify; white-space: pre-line; margin-bottom: var(--s3); }
+.detail-spec { display: flex; justify-content: space-between; gap: var(--s2); padding: 12px 0; border-top: 1px solid var(--linha); font-size: 14px; }
+.detail-spec:last-of-type { border-bottom: 1px solid var(--linha); }
+.detail-spec span { color: var(--texto-suave); }
+.detail-spec strong { font-weight: 500; text-align: right; }
+.detail-actions { display: flex; gap: var(--s2); margin-top: var(--s4); align-items: center; }
+.detail-actions .qty button { width: 44px; height: 44px; }
+.detail-actions .btn { flex: 1; }

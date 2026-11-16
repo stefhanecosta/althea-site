@@ -1,0 +1,23 @@
+/* ---------- Footer ---------- */
+.footer { background: var(--rosa); padding: var(--s10) 0 var(--s4); }
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.2fr 1fr;
+  gap: var(--s5);
+}
+.footer-logo { width: 168px; height: auto; }
+.footer-heading {
+  font-size: 12px; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase;
+  margin-bottom: var(--s2);
+}
+.footer-col li { font-size: 14px; margin-bottom: var(--s1); }
+.footer-col a:hover, .footer-col .link-btn:hover { text-decoration: underline; text-underline-offset: 3px; }
+.footer-col .link-btn { text-decoration: none; }
+.footer-bottom {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--s1);
+  margin-top: var(--s8);
+  padding-top: var(--s3);
+  border-top: 1px solid rgba(62, 56, 51, .18);
+  font-size: 13px;
+}

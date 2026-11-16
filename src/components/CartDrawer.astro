@@ -1,0 +1,29 @@
+---
+// Componente da loja ALTHÉA.
+---
+<!-- ================= CARRINHO (DRAWER) ================= -->
+  <div class="overlay" id="cartOverlay" hidden></div>
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true" tabindex="-1">
+    <div class="drawer-head">
+      <h2 class="drawer-title" id="cartTitle">Meu carrinho</h2>
+      <button class="icon-btn" id="cartClose" aria-label="Fechar carrinho">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot">
+      <div class="drawer-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">R$ 0,00</strong>
+      </div>
+      <p class="drawer-note">Frete e forma de pagamento são combinados no WhatsApp.</p>
+      <button class="btn btn-dark btn-block btn-lg" id="checkoutBtn">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="btn-icon"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12Z"/></svg>
+        Finalizar pelo WhatsApp
+      </button>
+      <div class="drawer-secondary">
+        <button class="btn btn-outline btn-block" id="continueBtn">Continuar comprando</button>
+        <button class="link-btn link-btn-muted" id="clearCartBtn">Limpar carrinho</button>
+      </div>
+    </div>
+  </aside>

@@ -1,0 +1,38 @@
+/* ---------- Busca ---------- */
+.search {
+  position: absolute; left: 0; right: 0; top: 100%;
+  background: var(--offwhite);
+  border-top: 1px solid var(--linha);
+  box-shadow: 0 16px 32px rgba(62, 56, 51, .1);
+  padding: var(--s3) 0;
+  animation: slideDown .25s var(--ease);
+}
+@keyframes slideDown { from { opacity: 0; transform: translateY(-8px); } }
+
+.search-box {
+  display: flex; align-items: center; gap: var(--s2);
+  border-bottom: 1px solid var(--marrom);
+  padding-bottom: var(--s1);
+}
+.search-box > svg { flex: none; color: var(--texto-suave); }
+.search-box input {
+  flex: 1; min-width: 0;
+  border: 0; background: transparent; outline: none;
+  font-size: 18px; padding: var(--s1) 0;
+}
+.search-box input::-webkit-search-cancel-button { display: none; }
+.search-close { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; }
+.search-close:hover { background: var(--rosa-suave); }
+
+.search-results { margin-top: var(--s2); max-height: 50vh; overflow-y: auto; }
+.search-results:empty { margin-top: 0; }
+.search-item {
+  display: flex; align-items: center; gap: var(--s2);
+  width: 100%; text-align: left;
+  padding: var(--s1); border-radius: var(--raio-sm);
+}
+.search-item:hover, .search-item:focus-visible { background: var(--rosa-suave); }
+.search-item img { width: 48px; height: 48px; object-fit: contain; background: var(--branco); border-radius: var(--raio-sm); }
+.search-item strong { display: block; font-size: 14px; font-weight: 600; }
+.search-item span { font-size: 13px; color: var(--texto-suave); }
+.search-empty { padding: var(--s2) var(--s1); color: var(--texto-suave); font-size: 14px; }

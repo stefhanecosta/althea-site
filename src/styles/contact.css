@@ -1,0 +1,17 @@
+/* ---------- Contato ---------- */
+.contact {
+  margin-top: var(--s12);
+  background: var(--marrom);
+  color: var(--offwhite);
+  padding: var(--s12) 0;
+}
+.contact-inner { text-align: center; display: flex; flex-direction: column; align-items: center; }
+.contact-title {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.1;
+  margin-bottom: var(--s2);
+}
+.contact-text { max-width: 520px; color: rgba(250, 247, 244, .75); margin-bottom: var(--s5); }
+.contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s2); }

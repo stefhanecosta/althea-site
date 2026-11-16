@@ -1,0 +1,23 @@
+/* ---------- Toast ---------- */
+.toast {
+  position: fixed; left: 50%; bottom: var(--s4); z-index: 80;
+  display: flex; align-items: center; gap: var(--s2);
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 12px 12px 12px var(--s3);
+  border-radius: 999px;
+  background: var(--marrom); color: var(--offwhite);
+  font-size: 14px;
+  box-shadow: var(--sombra-forte);
+  transform: translate(-50%, 24px);
+  opacity: 0; pointer-events: none;
+  transition: transform .35s var(--ease), opacity .35s var(--ease);
+}
+.toast.is-visible { transform: translate(-50%, 0); opacity: 1; pointer-events: auto; }
+.toast span { flex: 1; }
+.toast button {
+  flex: none;
+  padding: 6px 14px; border-radius: 999px;
+  background: var(--rosa); color: var(--marrom);
+  font-size: 13px; font-weight: 500;
+}

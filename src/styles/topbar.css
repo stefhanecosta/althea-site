@@ -1,0 +1,8 @@
+/* ---------- Barra superior ---------- */
+.topbar {
+  background: #3e3833;
+  color: var(--branco);
+  text-align: center;
+  padding: 10px var(--s2);
+}
+.topbar-text { font-size: 13px; font-weight: 500; letter-spacing: .02em; }

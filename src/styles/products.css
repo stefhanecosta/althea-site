@@ -1,0 +1,141 @@
+/* ---------- Produtos ---------- */
+.products-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  flex-wrap: wrap; gap: var(--s3);
+}
+
+.products .section-title {
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.15;
+  color: var(--texto);
+  margin-bottom: var(--s3);
+}
+
+.filters { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.chip {
+  min-height: 36px; padding: 0 var(--s2);
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  font-size: 15px; 
+  font-weight: 500;
+  background: var(--branco);
+  transition: all .2s var(--ease);
+}
+.chip:hover { border-color: var(--marrom); }
+.chip[aria-pressed="true"] { background: var(--marrom); border-color: var(--marrom); color: var(--offwhite); }
+
+.products-status { margin-top: var(--s2); font-size: 14px; color: var(--texto-suave); min-height: 22px; }
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 290px));
+  gap: 12px;
+  margin-top: 24px;
+  justify-content: center
+}
+
+/* Card — segue o modelo do Figma: moldura rosa-clara + cartão branco */
+.card {
+  border-radius: var(--raio);
+  padding: var(--s2);
+  height: 100%;
+  animation: fadeUp .5s var(--ease) both;
+}
+@keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } }
+
+.card-inner {
+  display: flex; flex-direction: column;
+  height: 100%;
+  background: var(--branco);
+  border-radius: var(--raio);
+  padding: var(--s2);
+  transition: box-shadow .35s var(--ease), transform .35s var(--ease);
+}
+.card:hover .card-inner { box-shadow: var(--sombra); transform: translateY(-2px); }
+
+.card-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.2/1;
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  overflow: hidden;
+  margin-bottom: var(--s2);
+}
+.card-media img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  padding: var(--s2);
+  transition: transform .6s var(--ease);
+}
+.card:hover .card-media img { transform: scale(1.05); }
+
+.badge {
+  position: absolute; top: 10px; left: 10px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--marrom); color: var(--offwhite);
+  font-size: 11px; font-weight: 500; letter-spacing: .02em;
+}
+
+.fav-btn {
+  position: absolute; top: 8px; right: 8px; z-index: 1;
+  display: grid; place-items: center;
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  color: var(--marrom);
+  transition: background-color .2s var(--ease), transform .2s var(--ease);
+}
+.fav-btn svg { width: 17px; height: 17px; }
+.fav-btn:hover { transform: scale(1.08); }
+.fav-btn[aria-pressed="true"] svg { fill: var(--marrom); }
+
+.card-name {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+.card-name a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.card-desc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--texto-suave);
+  display: -webkit-box;
+  text-align: justify;
+
+  line-clamp: 3;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.card-details {
+  align-self: flex-start;
+  margin-top: var(--s1);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.card-foot {
+  display: flex; flex-direction: column; align-items: stretch; gap: 12px;
+  margin-top: auto;
+  padding-top: var(--s2);
+  border-top: 1px solid var(--linha);
+}
+.card-desc + .card-details { margin-bottom: var(--s2); }
+.price { font-size: 16px; font-weight: 600; line-height: 1.2; }
+.price small { display: block; white-space: nowrap; font-size: 11px; font-weight: 400; color: var(--texto-suave); margin-top: 2px; }
+.card-add { width: 100%; min-height: 40px; padding: 0 12px; font-size: 13px; }
+
+.products-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--s8) var(--s2);
+  color: var(--texto-suave);
+}
+.products-empty .btn { margin-top: var(--s2); }

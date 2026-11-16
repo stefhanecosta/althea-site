@@ -1,0 +1,17 @@
+/* Entrada de estilos: ordem original preservada para evitar regressões. */
+@import "./tokens.css";
+@import "./base.css";
+@import "./buttons.css";
+@import "./topbar.css";
+@import "./header.css";
+@import "./search.css";
+@import "./hero.css";
+@import "./categories.css";
+@import "./products.css";
+@import "./about.css";
+@import "./contact.css";
+@import "./footer.css";
+@import "./cart.css";
+@import "./modal.css";
+@import "./toast.css";
+@import "./responsive.css";

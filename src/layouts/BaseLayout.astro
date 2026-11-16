@@ -1,0 +1,27 @@
+---
+import '../styles/main.css';
+const { title = 'ALTHÉA — Saúde, beleza e bem-estar' } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content="ALTHÉA: loja online de produtos para saúde, beleza e bem-estar. Monte seu pedido e finalize pelo WhatsApp." />
+  <meta name="theme-color" content="#FAF7F4" />
+  <link rel="icon" type="image/png" href="/img/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  
+</head>
+<body>
+  <a class="skip-link" href="#products">Pular para os produtos</a>
+  <slot />
+  <!-- Scripts clássicos mantidos para preservar carrinho e filtros sem hidratação. -->
+  <script is:inline src="/js/produtos.js"></script>
+  <script is:inline src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 520px;
+  padding: 40px 0;
+
+  background: linear-gradient(
+    90deg,
+    #FAF2EC 0%,
+    #F3E2D9 30%,
+    #EBD5CA 55%,
+    #E8CFC3 100%
+  );
+
+  margin-top: 0;
+}
+
+/* Imagem de fundo */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+/* Gradiente sobre a imagem */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: none;
+
+  background: linear-gradient(
+    90deg,
+    #FAF2EC 0%,
+    rgba(250, 242, 236, .85) 18%,
+    rgba(250, 242, 236, .35) 32%,
+    transparent 50%
+  );
+}
+
+.hero-image .hero-overlay {
+  display: block;
+}
+
+/* Conteúdo do Hero */
+.hero-inner {
+  position: relative;
+}
+
+.hero-text {
+  max-width: 650px;
+}
+
+.hero .eyebrow {
+  color: var(--marrom);
+  letter-spacing: .24em;
+  margin-bottom: var(--s4);
+}
+
+/* Título */
+.hero-title {
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-size: clamp(48px, 5.2vw, 78px);
+  line-height: 1.13;
+  letter-spacing: -.035em;
+  color: var(--marrom);
+  margin-bottom: var(--s3);
+}
+
+/* Descrição */
+.hero-lead {
+  font-family: var(--fonte-texto);
+  font-weight: 400;
+  font-size: clamp(16px, 1.4vw, 19px);
+  line-height: 1.8;
+  color: #62554E;
+  max-width: 520px;
+  margin-bottom: var(--s5);
+}
+
+/* Botão */
+.hero .btn-dark {
+  min-height: 58px;
+  padding: 0 var(--s4);
+  background: var(--marrom);
+  font-family: var(--fonte-titulo);
+  font-size: 17px;
+}
+
+.hero .btn-dark:hover {
+  background: var(--hero-marrom-hover);
+}
+
+/* Imagem alternativa, se o projeto usar fallback sem vídeo. */
+.hero-bg img:not(.is-product) {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: cover;
+
+  /* Transição lateral esquerda e inferior */
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, #000 12%),
+    linear-gradient(to bottom, #000 0%, #000 95%, transparent 100%);
+
+  -webkit-mask-composite: source-in;
+
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 12%),
+    linear-gradient(to bottom, #000 0%, #000 95%, transparent 100%);
+
+  mask-composite: intersect;
+}

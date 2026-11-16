@@ -1,0 +1,101 @@
+---
+// Componente da loja ALTHÉA.
+---
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="container header-inner">
+
+    <!-- Logo -->
+    <a href="#home" class="logo" aria-label="ALTHÉA — página inicial">
+      <img
+        class="logo-symbol"
+        src="/img/logo-simbolo.png"
+        alt=""
+        width="48"
+        height="48"
+      />
+      <img
+        class="logo-name"
+        src="/img/logo-nome.png"
+        alt="ALTHÉA"
+        width="155"
+        height="40"
+      />
+    </a>
+
+    <!-- Navegação -->
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <ul class="nav-list">
+        <li><a href="#home" class="nav-link is-active">Início</a></li>
+        <li><a href="#products" class="nav-link">Produtos</a></li>
+        <li><a href="#about" class="nav-link">Sobre</a></li>
+        <li><a href="#contact" class="nav-link">Contato</a></li>
+      </ul>
+    </nav>
+
+    <!-- Ações -->
+    <div class="header-actions">
+
+      <button class="icon-btn" id="searchToggle"
+        aria-label="Buscar produtos"
+        aria-expanded="false"
+        aria-controls="searchPanel">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m20 20-3.5-3.5"/>
+        </svg>
+      </button>
+
+      <button class="icon-btn cart-btn" id="cartToggle"
+        aria-label="Abrir carrinho"
+        aria-controls="cartDrawer">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6.2"/>
+          <circle cx="9.5" cy="20" r="1.2"/>
+          <circle cx="17" cy="20" r="1.2"/>
+        </svg>
+        <span class="cart-btn-count" id="cartCount" aria-live="polite">0</span>
+      </button>
+
+      <button class="icon-btn menu-btn" id="menuToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Busca -->
+  <div class="search" id="searchPanel" hidden>
+    <div class="container">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m20 20-3.5-3.5"/>
+        </svg>
+
+        <label for="searchInput" class="sr-only">Buscar produtos</label>
+
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Buscar produtos, ex.: sérum"
+          autocomplete="off"
+        />
+
+        <button class="search-close" id="searchClose" aria-label="Fechar busca">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18"/>
+          </svg>
+        </button>
+      </div>
+
+      <ul class="search-results" id="searchResults"
+        role="listbox" aria-label="Resultados da busca"></ul>
+    </div>
+  </div>
+</header>
